@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+body {
+    background-color: plum;
+    padding-top: 100px;
+}
+.box {
+    z-index: 2;
+    background: linear-gradient(
+        to right,
+        #4facfe,
+        #00f2fe,
+        #00f2fe,
+        #00f2fe,
+        #4facfe
+    );
+}
+.portfolio {
+    font-size: 20rem;
+    font-weight: bold;
+    color: white;
+}
+.name {
+    font-family: "Oooh Baby", cursive;
+    font-weight: 400;
+    font-size: 9rem;
+    color: rgb(85, 84, 84);
+    margin-top: -300px;
+    font-weight: lighter;
+    /* -webkit-text-stroke: 1px rgb(255, 255, 255, 0.733); */
+    text-shadow: 2px 0 rgb(255, 255, 255), -2px 0 black, 0 2px rgb(98, 0, 255),
+        0 -2px rgb(0, 85, 255), 2px 2px rgb(0, 255, 251),
+        -2px -2px rgb(81, 255, 0), 2px -2px rgb(255, 238, 0),
+        -2px 2px rgb(255, 0, 0);
+}
